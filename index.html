@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>EXPEDITUS Trading Battalion | Analizy i Pomysły</title>
+    <title>EXPEDITUS Trading Battalion | Analizy i Aktualizacje</title>
     <style>
         :root {
             --bg-color: #0b0e14;
@@ -25,7 +25,7 @@
             flex-direction: column;
             align-items: center;
             text-align: center;
-            padding: 50px 20px;
+            padding: 48px 24px;
             background: var(--card-bg);
             border: 1px solid var(--border);
             border-radius: 12px;
@@ -37,22 +37,30 @@
             border-radius: 50%;
             object-fit: cover;
             border: 2px solid var(--accent);
-            margin-bottom: 20px;
+            margin-bottom: 18px;
             background-color: #1e222d;
         }
         h1 { font-size: 2rem; color: #ffffff; margin-bottom: 10px; letter-spacing: 0.5px; }
-        .bio { max-width: 600px; color: var(--text-muted); margin-bottom: 25px; font-size: 1.05rem; }
-        .btn {
-            display: inline-block;
-            background: var(--accent);
-            color: #fff;
-            text-decoration: none;
-            padding: 10px 24px;
-            border-radius: 6px;
-            font-weight: 600;
-            transition: background 0.2s;
+        .bio { max-width: 660px; color: var(--text-main); margin-bottom: 22px; font-size: 1.05rem; }
+        .mission-box {
+            max-width: 700px;
+            background: var(--bg-color);
+            border: 1px solid var(--border);
+            border-left: 4px solid var(--green);
+            border-radius: 8px;
+            padding: 18px 22px;
+            text-align: left;
+            font-size: 0.95rem;
+            color: var(--text-muted);
         }
-        .btn:hover { background: var(--accent-hover); }
+        .mission-title {
+            color: #26a69a;
+            font-weight: 700;
+            font-size: 1rem;
+            margin-bottom: 6px;
+            display: block;
+        }
+        .mission-box strong { color: #ffffff; }
 
         /* Sekcja analiz */
         .section-title { font-size: 1.4rem; margin-bottom: 20px; color: #ffffff; border-left: 4px solid var(--accent); padding-left: 12px; }
@@ -166,8 +174,11 @@
     <header>
         <img src="logo.jpg" alt="EXPEDITUS Trading Battalion Logo" class="logo" onerror="this.style.display='none'">
         <h1>EXPEDITUS Trading Battalion</h1>
-        <p class="bio">Traderzy pomagają potrzebującym. 10% zysku każdego miesiąca przekazywane na cele charytatywne! Dołącz do nas!</p>
-        <a href="https://pl.tradingview.com/u/EXPEDITUS_Trading_Battalion/" target="_blank" rel="noopener" class="btn">Zobacz profil na TradingView</a>
+        <p class="bio">Trading z realnym celem. Łączymy chłodną analizę rynków z konkretnym wsparciem dla tych, którzy najbardziej go potrzebują.</p>
+        <div class="mission-box">
+            <span class="mission-title">10% miesięcznego zysku na cele charytatywne</span>
+            Każdy udany miesiąc na rynku to realna pomoc w prawdziwym świecie. <strong>10% wypracowanego zysku</strong> co miesiąca trafia bezpośrednio na wybrane cele charytatywne. Poniżej dokumentujemy nasze analizy, setupy i wyniki krok po kroku — bo dobry wynik na wykresie smakuje najlepiej wtedy, gdy zmienia czyjeś życie na lepsze.
+        </div>
     </header>
 
     <h2 class="section-title">Najnowsze analizy i aktualizacje</h2>
